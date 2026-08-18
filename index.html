@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Shekhar Manwar — iOS Apps</title>
+<meta name="description" content="Portal for iOS apps built by Shekhar Manwar, starting with My iHealth App — track and monitor your health data." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,300..900;1,300..900&family=Plus+Jakarta+Sans:wght@300..800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#f7f8fa;
+    --surface:#ffffff;
+    --ink:#111318;
+    --muted:#5c6270;
+    --line:#e4e7ec;
+    --accent:#0a84ff;
+    --accent-soft:#e8f2ff;
+    --radius:20px;
+    --maxw:900px;
+  }
+
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Mona Sans","Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:20px;
+    line-height:1.6;
+    letter-spacing:-0.01em;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .wrap{
+    max-width:var(--maxw);
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ---------- header ---------- */
+  header{
+    padding:44px 0 0;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-weight:700;
+    font-size:22px;
+    letter-spacing:-0.02em;
+  }
+  .dot{
+    width:14px;height:14px;border-radius:50%;
+    background:var(--accent);
+    display:inline-block;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    padding:72px 0 64px;
+  }
+  .eyebrow{
+    display:inline-block;
+    font-size:15px;
+    font-weight:600;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--accent);
+    background:var(--accent-soft);
+    padding:8px 16px;
+    border-radius:999px;
+    margin-bottom:28px;
+  }
+  h1{
+    font-size:clamp(44px,7vw,76px);
+    line-height:1.05;
+    letter-spacing:-0.035em;
+    font-weight:800;
+    margin:0 0 24px;
+  }
+  .lede{
+    font-size:clamp(21px,2.4vw,26px);
+    color:var(--muted);
+    max-width:640px;
+    margin:0;
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:56px 0;border-top:1px solid var(--line);}
+  h2{
+    font-size:clamp(28px,3.6vw,40px);
+    letter-spacing:-0.03em;
+    font-weight:700;
+    margin:0 0 20px;
+  }
+  p{margin:0 0 18px;color:var(--muted);}
+  p strong{color:var(--ink);font-weight:650;}
+
+  /* ---------- app card ---------- */
+  .card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:36px;
+    margin-top:8px;
+  }
+  .card-head{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:22px;
+  }
+  .app-icon{
+    width:68px;height:68px;
+    border-radius:18px;
+    background:linear-gradient(145deg,#0a84ff,#5ac8fa);
+    display:flex;align-items:center;justify-content:center;
+    flex:none;
+  }
+  .app-icon svg{width:34px;height:34px;}
+  .app-name{
+    font-size:28px;
+    font-weight:750;
+    letter-spacing:-0.02em;
+    line-height:1.2;
+    margin:0;
+  }
+  .app-kicker{
+    font-size:16px;
+    color:var(--muted);
+    margin:2px 0 0;
+  }
+
+  ul{
+    list-style:none;
+    padding:0;
+    margin:24px 0 0;
+    display:grid;
+    gap:12px;
+  }
+  li{
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+    color:var(--muted);
+    font-size:18px;
+  }
+  li::before{
+    content:"";
+    width:8px;height:8px;
+    border-radius:50%;
+    background:var(--accent);
+    flex:none;
+    margin-top:11px;
+  }
+
+  .badge{
+    display:inline-block;
+    margin-top:28px;
+    font-size:15px;
+    font-weight:600;
+    color:var(--muted);
+    border:1px dashed var(--line);
+    border-radius:999px;
+    padding:8px 18px;
+  }
+
+  /* ---------- footer ---------- */
+  footer{
+    border-top:1px solid var(--line);
+    padding:40px 0 56px;
+    font-size:16px;
+    color:var(--muted);
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px 24px;
+    justify-content:space-between;
+  }
+  footer a{color:var(--ink);text-decoration:none;font-weight:600;}
+  footer a:hover{color:var(--accent);}
+
+  @media (max-width:600px){
+    body{font-size:18px;}
+    .hero{padding:52px 0 44px;}
+    .card{padding:26px;}
+    section{padding:44px 0;}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <div class="brand"><span class="dot"></span> Shekhar Manwar</div>
+  </header>
+
+  <div class="hero">
+    <span class="eyebrow">iOS Developer</span>
+    <h1>I build iOS apps<br />with Swift.</h1>
+    <p class="lede">This is my portal — a simple home for the apps I design and ship for iPhone. Everything here is built natively in Swift.</p>
+  </div>
+
+  <section>
+    <h2>About me</h2>
+    <p>I'm <strong>Shekhar Manwar</strong>, an iOS developer. I work mainly with <strong>Swift</strong> and <strong>SwiftUI</strong>, focusing on apps that are clean, fast, and useful in everyday life.</p>
+    <p>This portal is where I collect those apps as they're released.</p>
+  </section>
+
+  <section>
+    <h2>The app</h2>
+
+    <div class="card">
+      <div class="card-head">
+        <div class="app-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+          </svg>
+        </div>
+        <div>
+          <h3 class="app-name">My iHealth App</h3>
+          <p class="app-kicker">Health tracking for iPhone</p>
+        </div>
+      </div>
+
+      <p><strong>My iHealth App</strong> helps you track your health data and monitor yourself over time. You log what matters, and the app turns it into a clear picture of how you're doing.</p>
+
+      <ul>
+        <li>Track daily health data in one place</li>
+        <li>See your trends over days and weeks</li>
+        <li>Monitor yourself without the clutter</li>
+        <li>Built natively in Swift for iOS</li>
+      </ul>
+
+      <span class="badge">In development</span>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Shekhar Manwar</span>
+    <span><a href="mailto:cto@thinkitive.com">Get in touch</a></span>
+  </footer>
+
+</div>
+
+</body>
+</html>
